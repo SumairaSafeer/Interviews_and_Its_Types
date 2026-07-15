@@ -95,11 +95,13 @@ Interviews_and_Its_Types/
 
 ---
 
-## 8. Prepared By
+## 👩‍🎓 Author
+
 **Sumaira Safeer**  
-FA22-BCE-019  
-BS Computer Engineering  
+Computer Engineer 
 COMSATS University Islamabad, Attock Campus  
+[LinkedIn](https://www.linkedin.com/in/sumaira-safeer-948804418/)
+
 
 ---
 
